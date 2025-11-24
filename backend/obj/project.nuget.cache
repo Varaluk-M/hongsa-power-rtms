@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "avewHK04Ouo=",
+  "success": true,
+  "projectFilePath": "D:\\00 Training (2)\\Web\\WebMonitoring\\hongsa-power-rtms\\backend\\Hongsa.Rtms.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Varaluk_M\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.0\\microsoft.aspnetcore.openapi.10.0.0.nupkg.sha512",
+    "C:\\Users\\Varaluk_M\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\Varaluk_M\\.nuget\\packages\\scalar.aspnetcore\\2.11.0\\scalar.aspnetcore.2.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}
