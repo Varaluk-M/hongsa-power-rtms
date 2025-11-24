@@ -32,3 +32,4 @@ D:\00 Training (2)\Web\WebMonitoring\hongsa-power-rtms\backend\obj\Debug\net10.0
 D:\00 Training (2)\Web\WebMonitoring\hongsa-power-rtms\backend\obj\Debug\net10.0\Hongsa.Rtms.Api.genruntimeconfig.cache
 D:\00 Training (2)\Web\WebMonitoring\hongsa-power-rtms\backend\obj\Debug\net10.0\ref\Hongsa.Rtms.Api.dll
 D:\00 Training (2)\Web\WebMonitoring\hongsa-power-rtms\backend\bin\Debug\net10.0\Scalar.AspNetCore.dll
+D:\00 Training (2)\Web\WebMonitoring\hongsa-power-rtms\backend\obj\Debug\net10.0\Hongsa.Rtms.Api.sourcelink.json
